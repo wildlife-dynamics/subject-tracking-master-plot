@@ -89,7 +89,7 @@ You'll be prompted to fill in the following parameters before running.
 
 | Field | Description | Default |
 |---|---|---|
-| Subject Group | **All subject groups** checks every subject on the site. **Choose a subject group** opens a drop-down of the subject groups on the chosen EarthRanger site (once a Data Source is selected) and checks only the subjects in the group you pick. To go back to every subject, pick **All subject groups** at the top of that drop-down. | All subject groups |
+| Subject Group | A drop-down that lists **All subject groups** first, then the subject groups on the chosen EarthRanger site (once a Data Source is selected). **All subject groups** checks every subject on the site; a group checks only the subjects in it. You can change the choice at any time. | All subject groups |
 | Include Inactive *(advanced)* | Include inactive subjects. | On |
 
 Filtering by subject group limits the **subjects** and their assignments. Sources are
