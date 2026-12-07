@@ -55,14 +55,17 @@
               "type": "null"
             },
             {
-              "title": "One subject group",
+              "title": "Choose a subject group",
               "type": "string",
               "ecoscope:transform": [
                 {
                   "transformer": "EarthRangerEnumResolver",
                   "transformer_kws": {
                     "type": "subject_group_name",
-                    "depends_on": "properties.er_connection.properties.data_source.properties.name"
+                    "depends_on": "properties.er_connection.properties.data_source.properties.name",
+                    "fixed_values": {
+                      "": "All subject groups"
+                    }
                   }
                 }
               ]
