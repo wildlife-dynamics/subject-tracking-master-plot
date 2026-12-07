@@ -54,7 +54,7 @@ requirements:
 
 rjsf-overrides:
   properties:
-    # Subject Group: "All subject groups" (null, the task default) or "One subject group" (a
+    # Subject Group: "All subject groups" (null, the task default) or "Choose a subject group" (a
     # drop-down of the chosen EarthRanger site's subject group names). A plain string field with
     # the lookup can't be left empty on Desktop: the lookup turns it into a oneOf of group names,
     # which an empty value fails, so the form won't submit. The lookup sits on the string branch
@@ -66,6 +66,11 @@ rjsf-overrides:
     # lists its options from anyOf (optionsList reads anyOf first), and the null branch throws
     # "schema cannot be inferred as a constant". null and a string never both match, so oneOf
     # validates the same.
+    # Once the group names load, the form shows the string branch alone: the lookup's drop-down
+    # takes the place of the whole field, All/Choose selector included, because both sit at the
+    # same place in the form data and the form keeps one field per place. fixed_values puts
+    # "All subject groups" at the top of that drop-down, so there is still a way back to every
+    # subject. Its value is an empty string, which get_subjects reads as no filter.
     subjects.properties.subject_group_name:
       title: Subject Group
       description: Check every subject on the site, or only the subjects in one group.
@@ -73,13 +78,15 @@ rjsf-overrides:
       oneOf:
       - title: All subject groups
         type: 'null'
-      - title: One subject group
+      - title: Choose a subject group
         type: string
         ecoscope:transform:
         - transformer: EarthRangerEnumResolver
           transformer_kws:
             type: subject_group_name
             depends_on: properties.er_connection.properties.data_source.properties.name
+            fixed_values:
+              '': All subject groups
 
 task-instance-defaults:
   skipif:

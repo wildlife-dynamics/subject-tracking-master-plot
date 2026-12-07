@@ -5,8 +5,8 @@
 
 ```yaml
 # fingerprint:
-artifacts_sha256_basic: 267badbc1afe647ff94f36f68bc04fa90d11aa4d9ae13f4257026d13f7023e49
-artifacts_sha256_strict: 76d1587c6c6bfa845ebbf46f565791fa521be8671d4a8d75a334df67f76112a8
+artifacts_sha256_basic: 4d701658d2ad7dee4a003a00fb6d268812de83749f6af309c9268de73a832baf
+artifacts_sha256_strict: b5a4e0f6506bbf9c6c44b5d75389a30c16a62adc5c61b449346ba2ff02a67a08
 installed_requirements:
 - channel: https://repo.prefix.dev/ecoscope-workflows/
   name: ecoscope-platform
@@ -21,7 +21,7 @@ installed_requirements:
   name: ecoscope-workflows-ext-custom
   version: {version: ==0.1.6}
 params_sha256: 036c72f3ebbce78c722a0d51db4e47c36d8c43e0be9d4081e89976ce41e16e0f
-spec_sha256: 6c2d2b0a6e0567a5b550154d80dcafb9705327248a445c0392d9b57475dcb8ba
+spec_sha256: e22a6c9250c869e17cbefdbbb285917f9307e9942ad3832999940e14b67fea09
 
 ```
 
