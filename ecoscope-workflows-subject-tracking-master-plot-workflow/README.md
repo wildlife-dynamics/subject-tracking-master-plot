@@ -5,8 +5,8 @@
 
 ```yaml
 # fingerprint:
-artifacts_sha256_basic: feeb727065542efc18c1bde0f1e2c06c91ae1ad8bc4a8a16a7bc0d5a190280bf
-artifacts_sha256_strict: 2cf19692ef42ddf44a191b5ec81c33890350cbc93d323dc47f40395c8e82bd05
+artifacts_sha256_basic: 7db1304cad8a808111651e8d75d150e4ee1adac79dba6ae1b9d3330efc4b5ea6
+artifacts_sha256_strict: 80b8409adb382fac5d6542011773717440b2409751d096cb0554249d2d906c09
 installed_requirements:
 - channel: https://repo.prefix.dev/ecoscope-workflows/
   name: ecoscope-platform
@@ -21,10 +21,11 @@ installed_requirements:
   name: ecoscope-workflows-ext-custom
   version: {version: ==0.3.8}
 params_sha256: 036c72f3ebbce78c722a0d51db4e47c36d8c43e0be9d4081e89976ce41e16e0f
-spec_sha256: 48d4eccc44c5c94096aa418efc27cbddfd7779e40a7ff9c9be8f4ccc02d4bfbe
+spec_sha256: 1e37f658c1a6cd725420695c1ac9c7bdec5bd45777a343032d366056ac568992
 
 ```
 
 # ecoscope-workflows-subject-tracking-master-plot-workflow
 
 ![](graph.png)
+
