@@ -5,7 +5,7 @@ platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
 
 [dependencies]
 # 0.10 is the first with the spec's `metadata:` block
-wt-compiler = ">=0.10.2, <0.11"
+wt-compiler = "==0.13.0"
 graphviz = "*"
 go-yq = "*"
 # wt-compiler runs `python -m ruff`: ruff 0.17 (conda-forge) has no Python module

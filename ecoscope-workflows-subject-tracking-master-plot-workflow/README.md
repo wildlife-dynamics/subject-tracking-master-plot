@@ -5,12 +5,12 @@
 
 ```yaml
 # fingerprint:
-artifacts_sha256_basic: feeb727065542efc18c1bde0f1e2c06c91ae1ad8bc4a8a16a7bc0d5a190280bf
-artifacts_sha256_strict: 21c06246e8dc29013812b48117934a464de080b9ad6b2a9d3ce8d7e2273f5684
+artifacts_sha256_basic: 7db1304cad8a808111651e8d75d150e4ee1adac79dba6ae1b9d3330efc4b5ea6
+artifacts_sha256_strict: 80b8409adb382fac5d6542011773717440b2409751d096cb0554249d2d906c09
 installed_requirements:
 - channel: https://repo.prefix.dev/ecoscope-workflows/
   name: ecoscope-platform
-  version: {version: ==2.25.3}
+  version: {version: ==2.49.1}
 - channel: conda-forge
   name: pydeck
   version: {version: ==0.9.2}
@@ -19,12 +19,13 @@ installed_requirements:
   version: {version: ==81.0.0}
 - channel: https://repo.prefix.dev/ecoscope-workflows-custom/
   name: ecoscope-workflows-ext-custom
-  version: {version: ==0.1.6}
+  version: {version: ==0.3.8}
 params_sha256: 036c72f3ebbce78c722a0d51db4e47c36d8c43e0be9d4081e89976ce41e16e0f
-spec_sha256: 29284d8a7b945a244fd732b8b8de94a230d4d8fcbd57426aacef7b61ece673aa
+spec_sha256: 1e37f658c1a6cd725420695c1ac9c7bdec5bd45777a343032d366056ac568992
 
 ```
 
 # ecoscope-workflows-subject-tracking-master-plot-workflow
 
 ![](graph.png)
+
