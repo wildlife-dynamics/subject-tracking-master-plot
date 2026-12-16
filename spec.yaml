@@ -37,7 +37,7 @@ metadata:
 
 requirements:
 - name: ecoscope-platform
-  version: ==2.25.3
+  version: ">=2.49.0,<3.0.0"
   channel: https://repo.prefix.dev/ecoscope-workflows/
 
 - name: pydeck
@@ -49,7 +49,7 @@ requirements:
   channel: conda-forge
 
 - name: ecoscope-workflows-ext-custom
-  version: ==0.1.6
+  version: ==0.3.8
   channel: https://repo.prefix.dev/ecoscope-workflows-custom/
 
 rjsf-overrides:
